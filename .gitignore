@@ -1,0 +1,21 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local settings and passwords
+.env
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Pipeline output. The published copies are in data/
+pipeline/output/
+
+# Written by notebook 00
+pipeline/reference_data/ontario_formulary_flat.csv
+pipeline/reference_data/ontario_medicine_candidates.csv

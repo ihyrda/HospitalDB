@@ -1,0 +1,4 @@
+id,category,name,rule,rows,known_rows,status,matches_known,seconds,first_rows
+V01,After load,Every table holds the published number of rows,Each of the 14 tables has exactly as many rows as its file in data/csv/.,0,0,PASS,yes,0.14,[]
+V02,After load,Constraints are enabled and trusted,"No key, unique, foreign key or CHECK constraint is disabled, and none is marked as not trusted.",0,0,PASS,yes,0.03,[]
+V19,After load,The views agree with the tables they summarise,"v_AppointmentFact has one row per appointment and flags only open stays as admitted, v_BillingLineItemFact has one row per line item, and v_DoctorWeeklySchedule totals the same hours as Doctor_Schedule.",0,0,PASS,yes,0.07,[]

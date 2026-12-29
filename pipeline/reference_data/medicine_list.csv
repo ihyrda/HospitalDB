@@ -1,0 +1,59 @@
+MedicineID,EntityMedicineName,DrugName,GenericName,Manufacturer,DosageForm,Strength,StockQuantity,Price,Category,Subcategory,SourceType,UsageCount,OriginalRecordText
+1,Acetaminophen,Novo-Gesic Tab,ACETAMINOPHEN,Novopharm Ltd.,nan,325mg,188,0.0114,CENTRAL NERVOUS SYSTEM DRUGS,ANALGESICS MISCELLANEOUS ANALGESICS AND ANTIPYRETICS,UsedInMedicalRecords,282,Acetaminophen 500 mg every 6 hours as needed
+2,Ibuprofen,Apo-Ibuprofen,IBUPROFEN,Apotex Inc.,Tab,200mg,53,0.0309,CENTRAL NERVOUS SYSTEM DRUGS,ANALGESICS NONSTEROIDAL ANTI-INFLAMMATORY AGENTS,UsedInMedicalRecords,257,Ibuprofen 400 mg every 8 hours as needed
+3,Omeprazole,Apo-Omeprazole Cap,OMEPRAZOLE,Apotex Inc.,nan,20mg,31,0.2287,GASTROINTESTINAL DRUGS,MISCELLANEOUS G.I. DRUGS,UsedInMedicalRecords,152,Omeprazole 20 mg once daily
+4,Cetirizine,Extra Strength Allergy Relief,CETIRIZINE HYDROCHLORIDE,Pharmascience Inc.,Tab,10mg,214,0.3938,ANTIHISTAMINES,nan,UsedInMedicalRecords,143,Cetirizine 10 mg once daily
+5,Naproxen,Teva-Naproxen EC,NAPROXEN,Teva Canada Limited,Ent Tab,250mg,95,0.2835,CENTRAL NERVOUS SYSTEM DRUGS,ANALGESICS NONSTEROIDAL ANTI-INFLAMMATORY AGENTS,UsedInMedicalRecords,85,Naproxen 250 mg twice daily
+6,Ondansetron,Apo-Ondansetron,ONDANSETRON HYDROCHLORIDE,Apotex Inc.,O/L,4mg/5mL,87,0.7952,GASTROINTESTINAL DRUGS,ANTIEMETICS AND ANTINAUSEANTS,UsedInMedicalRecords,54,Ondansetron 4 mg as needed for nausea
+7,Cyclobenzaprine,Flexeril,CYCLOBENZAPRINE HCL,"Merck Frosst Canada & Cie, Merck Frosst Canada & Co.",Tab,10mg,82,23.52,AUTONOMIC AGENTS,SKELETAL MUSCLE RELAXANTS,UsedInMedicalRecords,36,Cyclobenzaprine 5 mg at bedtime
+8,Lisinopril,Apo-Lisinopril,LISINOPRIL,Apotex Inc.,Tab,5mg,60,0.1347,CARDIOVASCULAR DRUGS,HYPOTENSIVE DRUGS (FOR DIURETICS SEE 40:28),UsedInMedicalRecords,25,Lisinopril 10 mg once daily
+9,Atorvastatin,Apo-Atorvastatin,ATORVASTATIN CALCIUM,Apotex Inc.,Tab,10mg,213,0.1743,CARDIOVASCULAR DRUGS,ANTILIPEMIC DRUGS,UsedInMedicalRecords,25,Atorvastatin 20 mg at bedtime
+10,Metoprolol,Apo-Metoprolol,METOPROLOL TARTRATE,Apotex Inc.,Tab,50mg,51,0.0624,CARDIOVASCULAR DRUGS,CARDIAC DRUGS,UsedInMedicalRecords,25,Metoprolol 25 mg twice daily
+11,Meclizine,Bonamine,MECLIZINE HCL,Pfizer Canada Inc.,Tab,25mg,198,0.2919,GASTROINTESTINAL DRUGS,ANTIEMETICS AND ANTINAUSEANTS,UsedInMedicalRecords,24,Meclizine 25 mg as needed for vertigo
+12,Gabapentin,PMS-Gabapentin,GABAPENTIN,Pharmascience Inc.,Cap,100mg,214,0.0416,CENTRAL NERVOUS SYSTEM DRUGS,ANTICONVULSANTS,UsedInMedicalRecords,24,Gabapentin 300 mg once daily
+13,Sumatriptan,PMS-Sumatriptan,SUMATRIPTAN SUCCINATE,Pharmascience Inc.,Tab,25mg,164,8.99,CENTRAL NERVOUS SYSTEM DRUGS,MISCELLANEOUS CENTRAL NERVOUS SYSTEM DRUGS,UsedInMedicalRecords,19,Sumatriptan 50 mg at onset of migraine
+14,Amlodipine,Teva-Amlodipine,AMLODIPINE,Teva Canada Limited,Tab,5mg,47,0.1343,CARDIOVASCULAR DRUGS,CARDIAC DRUGS,UsedInMedicalRecords,18,Amlodipine 5 mg once daily
+17,Salbutamol,Apo-Salvent,SALBUTAMOL,Apotex Inc.,Tab,2mg,33,0.1274,AUTONOMIC AGENTS,SYMPATHOMIMETIC (ADRENERGIC) AGENTS,UsedInMedicalRecords,10,Salbutamol inhaler 2 puffs as needed
+18,Amoxicillin,Novamoxin,AMOXICILLIN,Teva Canada Limited,Cap,250mg,32,0.0672,ANTI-INFECTIVE AGENTS,ANTIBIOTICS PENICILLINS,UsedInMedicalRecords,10,Amoxicillin 250 mg three times daily for 7 days
+19,Tobramycin,Tobrex,TOBRAMYCIN,Novartis Pharma Canada Inc.,Oph Oint,0.3%,116,2.7514,"EYE, EAR, NOSE AND THROAT PREPARATIONS",ANTI-INFECTIVES ANTIBIOTICS,ExtraFromOntarioFile,0,
+20,Nutritional Product,Peptamen Junior 1.5,NUTRITIONAL PRODUCT,Nestle Health Science,Liq - 250mL Tetra Pk,1.5Kcal/mL,241,13.2224,MISCELLANEOUS,NUTRITION PRODUCTS,ExtraFromOntarioFile,0,
+21,Zolmitriptan,Teva-Zolmitriptan,ZOLMITRIPTAN,Teva Canada Limited,Tab,2.5mg,113,6.8583,CENTRAL NERVOUS SYSTEM DRUGS,MISCELLANEOUS CENTRAL NERVOUS SYSTEM DRUGS,ExtraFromOntarioFile,0,
+22,Folic Acid,Folic Acid,FOLIC ACID,A A Pharma Inc.,Tab,5mg,179,0.0404,VITAMINS,VITAMIN B,ExtraFromOntarioFile,0,
+23,Hydroxyurea,Mylan-Hydroxyurea,HYDROXYUREA,Mylan Pharmaceuticals ULC,Cap,500mg,92,1.0203,ANTINEOPLASTIC AGENTS,nan,ExtraFromOntarioFile,0,
+24,Evolocumab,Repatha,EVOLOCUMAB,Amgen Canada Inc.,Inj Sol-Pref Syr Autoinj,140mg/mL,231,291.665,CARDIOVASCULAR DRUGS,ANTILIPEMIC DRUGS,ExtraFromOntarioFile,0,
+25,Brinzolamide,Azopt,BRINZOLAMIDE,Novartis Pharma Canada Inc.,Oph Susp,1%,36,3.556,"EYE, EAR, NOSE AND THROAT PREPARATIONS","OTHER EYE, EAR, NOSE AND THROAT AGENTS",ExtraFromOntarioFile,0,
+26,Leflunomide,Accel-Leflunomide,LEFLUNOMIDE,Accel Pharma Inc.,Tab,10mg,211,2.0,UNCLASSIFIED THERAPEUTIC AGENTS,nan,ExtraFromOntarioFile,0,
+27,Nitroglycerin,Nitrolingual Pumpspray,NITROGLYCERIN,Juno Pharmaceuticals Corp.,Sp-180 Dose Pk,0.4mg/Metered Dose,142,8.42,CARDIOVASCULAR DRUGS,VASODILATING DRUGS,ExtraFromOntarioFile,0,
+28,Phenobarbital,Phenobarb,PHENOBARBITAL,"Pendopharm, Division of Pharmascience Inc.",Tab,15mg,162,0.1508,CENTRAL NERVOUS SYSTEM DRUGS,SEDATIVES AND HYPNOTICS,ExtraFromOntarioFile,0,
+29,Pancrelipase Equivalent To Lipase & Amylase & Protease,Viokace,PANCRELIPASE EQUIVALENT TO LIPASE & AMYLASE & PROTEASE,Nestle Enterprises S.A.,Tab,10440 & 56400 & 57100 USP Units,56,0.4054,GASTROINTESTINAL DRUGS,DIGESTANTS,ExtraFromOntarioFile,0,
+30,Testosterone Undecanoate,PMS-Testosterone,TESTOSTERONE UNDECANOATE,Pharmascience Inc.,Cap,40mg,121,0.47,HORMONES AND SUBSTITUTES,ANDROGENS,ExtraFromOntarioFile,0,
+31,Atovaquone & Proguanil Hcl,Teva-Atovaquone Proguanil,ATOVAQUONE & PROGUANIL HCL,Teva Canada Limited,Tab,250mg & 100mg,45,4.1308,ANTI-INFECTIVE AGENTS,PLASMODICIDES (ANTIMALARIALS),ExtraFromOntarioFile,0,
+32,Glyburide,Apo-Glyburide,GLYBURIDE,Apotex Inc.,Tab,2.5mg,166,0.0321,HORMONES AND SUBSTITUTES,ANTI-DIABETIC AGENTS ORAL ANTI-DIABETIC AGENTS,ExtraFromOntarioFile,0,
+33,Amoxicillin & Clavulanic Acid,Jamp Amoxi Clav Suspension,AMOXICILLIN & CLAVULANIC ACID,Jamp Pharma Corporation,Susp,200mg & 28.5mg/5mL,100,0.1007,ANTI-INFECTIVE AGENTS,ANTIBIOTICS PENICILLINS,ExtraFromOntarioFile,0,
+34,Rizatriptan,Jamp-Rizatriptan,RIZATRIPTAN,Jamp Pharma Corporation,Tab,5mg,237,11.115,CENTRAL NERVOUS SYSTEM DRUGS,MISCELLANEOUS CENTRAL NERVOUS SYSTEM DRUGS,ExtraFromOntarioFile,0,
+35,Ethinyl Estradiol & Norethindrone Acetate,Minestrin 1/20,ETHINYL ESTRADIOL & NORETHINDRONE ACETATE,Warner Chilcott Canada Co.,Tab-21 Pk,0.02mg & 1mg,185,16.9915,HORMONES AND SUBSTITUTES,PROGESTOGENS AND ORAL CONTRACEPTIVES,ExtraFromOntarioFile,0,
+36,Glucose Oxi-Reductase,Accu-Chek Mobile,GLUCOSE OXI-REDUCTASE,Roche Diabetes Care GmbH,Strip,nan,183,0.7481,MISCELLANEOUS,DIABETIC TESTING AGENTS,ExtraFromOntarioFile,0,
+37,Terconazole,Taro-Terconazole,TERCONAZOLE,Taro Pharmaceuticals Inc.,Vag Cr,0.4%,245,0.6354,SKIN AND MUCOUS MEMBRANE PREPARATIONS,ANTI-INFECTIVES FUNGICIDES,ExtraFromOntarioFile,0,
+38,Tofacitinib Citrate,Taro-Tofacitinib XR,TOFACITINIB CITRATE,Taro Pharmaceuticals Inc.,ER Tab,11mg,117,27.2507,UNCLASSIFIED THERAPEUTIC AGENTS,DISEASE-MODIFYING ANTIRHEUMATIC AGENTS,ExtraFromOntarioFile,0,
+39,Tolterodine L-Tartrate,Teva-Tolterodine LA,TOLTERODINE L-TARTRATE,Teva Canada Limited,SR Cap,2mg,172,0.9822,UNCLASSIFIED THERAPEUTIC AGENTS,nan,ExtraFromOntarioFile,0,
+40,Bilastine,Auro-Bilastine,BILASTINE,Auro Pharma Inc.,Tab,20mg,74,1.1229,ANTIHISTAMINES,nan,ExtraFromOntarioFile,0,
+41,Leuprolide Acetate,Zeulide Depot,LEUPROLIDE ACETATE,Verity Pharmaceuticals Inc.,Pd for Inj - Vial Pk,3.75mg/Vial,205,304.0,ANTINEOPLASTIC AGENTS,nan,ExtraFromOntarioFile,0,
+42,Clobazam,Teva-Clobazam,CLOBAZAM,Teva Canada Limited,Tab,10mg,42,0.2197,CENTRAL NERVOUS SYSTEM DRUGS,ANTICONVULSANTS,ExtraFromOntarioFile,0,
+43,Selegiline Hcl,Selegiline,SELEGILINE HCL,A A Pharma Inc.,Tab,5mg,36,1.7072,UNCLASSIFIED THERAPEUTIC AGENTS,nan,ExtraFromOntarioFile,0,
+44,Norethindrone,Movisse,NORETHINDRONE,Mylan Pharmaceuticals ULC,Tab-28 Pk,0.35mg,194,10.99,HORMONES AND SUBSTITUTES,PROGESTOGENS AND ORAL CONTRACEPTIVES,ExtraFromOntarioFile,0,
+45,Ketoconazole,Ketoderm,KETOCONAZOLE,Taro Pharmaceuticals Inc.,Cr,2%,83,0.4043,SKIN AND MUCOUS MEMBRANE PREPARATIONS,ANTI-INFECTIVES FUNGICIDES,ExtraFromOntarioFile,0,
+46,Fluvastatin Sodium,Lescol XL,FLUVASTATIN SODIUM,Novartis Pharma Canada Inc.,ER Tab,80mg,222,1.6225,CARDIOVASCULAR DRUGS,ANTILIPEMIC DRUGS,ExtraFromOntarioFile,0,
+47,Pimozide,Orap,PIMOZIDE,A A Pharma Inc.,Tab,2mg,99,0.2279,CENTRAL NERVOUS SYSTEM DRUGS,PSYCHOTHERAPEUTIC AGENTS TRANQUILIZERS,ExtraFromOntarioFile,0,
+48,Eplerenone,Mint-Eplerenone,EPLERENONE,Mint Pharmaceuticals Inc.,Tab,25mg,45,1.373,CARDIOVASCULAR DRUGS,HYPOTENSIVE DRUGS (FOR DIURETICS SEE 40:28),ExtraFromOntarioFile,0,
+49,Tramadol Hcl,Taro-Tramadol ER,TRAMADOL HCL,Taro Pharmaceuticals Inc.,ER Tab,100mg,243,0.7853,CENTRAL NERVOUS SYSTEM DRUGS,ANALGESICS OPIATE AGONISTS,ExtraFromOntarioFile,0,
+50,Riluzole,Apo-Riluzole,RILUZOLE,Apotex Inc.,Tab,50mg,84,7.363,UNCLASSIFIED THERAPEUTIC AGENTS,nan,ExtraFromOntarioFile,0,
+51,Glatiramer Acetate,Glatect,GLATIRAMER ACETATE,Pharmascience Inc.,Inj Sol-Pref Syr 1mL Pk,20mg/mL,246,35.84,UNCLASSIFIED THERAPEUTIC AGENTS,BIOLOGIC RESPONSE MODIFIERS,ExtraFromOntarioFile,0,
+52,Benztropine Mesylate,PDP-Benztropine,BENZTROPINE MESYLATE,"Pendopharm, Division of Pharmascience Inc.",Tab,1mg,50,0.0563,AUTONOMIC AGENTS,PARASYMPATHOLYTIC (CHOLINERGIC BLOCKING) AGENTS,ExtraFromOntarioFile,0,
+53,Sotalol Hcl,Ratio-Sotalol,SOTALOL HCL,Ratiopharm Inc.,Tab,160mg,122,0.1623,CARDIOVASCULAR DRUGS,CARDIAC DRUGS,ExtraFromOntarioFile,0,
+54,Irbesartan,Teva-Irbesartan,IRBESARTAN,Teva Canada Limited,Tab,75mg,96,0.2281,CARDIOVASCULAR DRUGS,HYPOTENSIVE DRUGS (FOR DIURETICS SEE 40:28),ExtraFromOntarioFile,0,
+55,Lisdexamfetamine Dimesylate,Taro-Lisdexamfetamine Chewable Tablets,LISDEXAMFETAMINE DIMESYLATE,Taro Pharmaceuticals Inc.,Chew Tab,10mg,141,1.1385,CENTRAL NERVOUS SYSTEM DRUGS,C.N.S. STIMULANTS,ExtraFromOntarioFile,0,
+56,Dipyridamole,Apo-Dipyridamole,DIPYRIDAMOLE,Apotex Inc.,Tab,25mg,187,0.2633,CARDIOVASCULAR DRUGS,VASODILATING DRUGS,ExtraFromOntarioFile,0,
+57,Docusate Sodium (Dioctyl Sodium Sulfosuccinate),Docusate Sodium,DOCUSATE SODIUM (DIOCTYL SODIUM SULFOSUCCINATE),Taro Pharmaceuticals Inc.,Cap,100mg,238,0.0328,GASTROINTESTINAL DRUGS,CATHARTICS,ExtraFromOntarioFile,0,
+58,Raloxifene Hcl,Apo-Raloxifene,RALOXIFENE HCL,Apotex Inc.,Tab,60mg,118,0.5134,UNCLASSIFIED THERAPEUTIC AGENTS,nan,ExtraFromOntarioFile,0,
+59,Ketorolac Tromethamine,Apo-Ketorolac,KETOROLAC TROMETHAMINE,Apotex Inc.,Tab,10mg,120,0.6028,CENTRAL NERVOUS SYSTEM DRUGS,ANALGESICS NONSTEROIDAL ANTI-INFLAMMATORY AGENTS,AddedForTemplates,0,Ketorolac Tromethamine 10 mg as needed
+60,Ferrous Sulfate,Ferrous Sulfate,FERROUS SULFATE,Generic,Tab,300mg,150,0.15,BLOOD FORMATION AND COAGULATION,ANTIANEMIA DRUGS,AddedForTemplates,0,Ferrous Sulfate 300 mg once daily

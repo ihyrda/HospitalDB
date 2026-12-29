@@ -1,0 +1,10 @@
+DepartmentID,DepartmentName,Location,PhoneExtension
+28,Emergency,Ground Floor,1001
+29,Cardiology,2nd Floor,2001
+30,Neurology,2nd Floor,2002
+31,Orthopedics,3rd Floor,3001
+32,Pediatrics,4th Floor,4001
+33,Radiology,1st Floor,1002
+34,Laboratory,Basement,9001
+35,Internal Medicine,3rd Floor,3002
+36,Critical Care,5th Floor,5001

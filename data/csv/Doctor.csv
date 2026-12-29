@@ -1,0 +1,36 @@
+DoctorID,FirstName,LastName,Specialization,PhoneNumber,Email,DepartmentID
+91,Danielle,Johnson,Emergency Physician,555-754-2824,danielle.johnson@hospitaldb.demo,28
+92,Joshua,Walker,Emergency Physician,555-130-2535,joshua.walker@hospitaldb.demo,28
+93,Jill,Rhodes,Emergency Physician,555-925-3615,jill.rhodes@hospitaldb.demo,28
+94,Patricia,Miller,Emergency Physician,555-570-9785,patricia.miller@hospitaldb.demo,28
+95,Robert,Johnson,Emergency Physician,555-396-2307,robert.johnson@hospitaldb.demo,28
+96,Jeffery,Wagner,Emergency Physician,555-723-3803,jeffery.wagner@hospitaldb.demo,28
+97,Anthony,Gonzalez,Emergency Physician,555-374-2084,anthony.gonzalez@hospitaldb.demo,28
+98,Debra,Gardner,Cardiologist,555-352-9830,debra.gardner@hospitaldb.demo,29
+99,Jeffrey,Lawrence,Cardiologist,555-193-1771,jeffrey.lawrence@hospitaldb.demo,29
+100,Lisa,Smith,Cardiologist,555-111-2876,lisa.smith@hospitaldb.demo,29
+101,Linda,Wolfe,Neurologist,555-369-9201,linda.wolfe@hospitaldb.demo,30
+102,Matthew,Moore,Neurologist,555-643-1009,matthew.moore@hospitaldb.demo,30
+103,Susan,Rogers,Neurologist,555-597-2133,susan.rogers@hospitaldb.demo,30
+104,Christopher,Davis,Orthopedic Surgeon,555-847-4295,christopher.davis@hospitaldb.demo,31
+105,Melanie,Munoz,Orthopedic Surgeon,555-335-4608,melanie.munoz@hospitaldb.demo,31
+106,Lindsay,Blair,Orthopedic Surgeon,555-343-5562,lindsay.blair@hospitaldb.demo,31
+107,Amanda,Dudley,Pediatrician,555-533-7735,amanda.dudley@hospitaldb.demo,32
+108,Nicholas,Arnold,Pediatrician,555-243-7912,nicholas.arnold@hospitaldb.demo,32
+109,Maria,Montgomery,Pediatrician,555-115-2528,maria.montgomery@hospitaldb.demo,32
+110,Michelle,Ray,Radiologist,555-902-8454,michelle.ray@hospitaldb.demo,33
+111,Janet,Williams,Radiologist,555-853-9883,janet.williams@hospitaldb.demo,33
+112,Jeremy,Roberts,Pathologist,555-620-2312,jeremy.roberts@hospitaldb.demo,34
+113,Christopher,Hall,Pathologist,555-183-7868,christopher.hall@hospitaldb.demo,34
+114,Craig,Ramirez,Internist,555-423-2188,craig.ramirez@hospitaldb.demo,35
+115,Cynthia,Diaz,Internist,555-457-2127,cynthia.diaz@hospitaldb.demo,35
+116,Mitchell,Clark,Internist,555-370-2891,mitchell.clark@hospitaldb.demo,35
+117,Joseph,Zuniga,Internist,555-966-1832,joseph.zuniga@hospitaldb.demo,35
+118,Deborah,Lynch,Internist,555-265-8239,deborah.lynch@hospitaldb.demo,35
+119,George,Daniel,Internist,555-230-1685,george.daniel@hospitaldb.demo,35
+120,Frank,Gray,Internist,555-735-3532,frank.gray@hospitaldb.demo,35
+121,Veronica,Bowman,Intensivist,555-930-5065,veronica.bowman@hospitaldb.demo,36
+122,Angela,Cohen,Intensivist,555-914-4728,angela.cohen@hospitaldb.demo,36
+123,Megan,Parsons,Intensivist,555-963-9785,megan.parsons@hospitaldb.demo,36
+124,Jeremy,Johnson,Intensivist,555-546-9379,jeremy.johnson@hospitaldb.demo,36
+125,Leslie,Adams,Intensivist,555-859-4228,leslie.adams@hospitaldb.demo,36

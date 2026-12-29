@@ -1,0 +1,19 @@
+check,name,status,rows,known_rows
+V03,Appointment department matches the doctor's department,PASS,0,0
+V04,Medical records match completed visits,PASS,0,0
+V05,Bills match appointment status,PASS,0,0
+V06,Payment details agree with payment status,PASS,0,0
+V07,Bill totals equal their line items,PASS,0,0
+V08,Rooms fit the visit they are assigned to,PASS,0,0
+V09,No room holds two stays at once,PASS,0,0
+V10,Appointments fall inside the doctor's schedule,PASS,0,0
+V11,Closed stays are within the limit for the room type,PASS,0,0
+V12,Every department is active in every month of 2025,KNOWN FAULT,9,9
+V13,No appointment is dated before the patient was born,KNOWN FAULT,52,52
+V14,A patient is in only one room at a time,KNOWN FAULT,226,226
+V15,No scheduled visit is marked as paid,PASS,0,0
+V16,No open stay is longer than the room type allows,KNOWN FAULT,5,5
+V17,IDs are unique and links resolve across all 14 files,PASS,0,0
+V18,Generated files are identical to the published dataset,PASS,0,0
+V20,Medication is charged exactly when a medicine was prescribed,PASS,0,0
+V21,Rooms are charged once per stay and never for Radiology or Laboratory,PASS,0,0

@@ -1,0 +1,59 @@
+MedicineID,MedicineName,Manufacturer,StockQuantity,Price
+169,Acetaminophen,Novopharm Ltd.,188,0.01
+170,Ibuprofen,Apotex Inc.,53,0.03
+171,Omeprazole,Apotex Inc.,31,0.23
+172,Cetirizine,Pharmascience Inc.,214,0.39
+173,Naproxen,Teva Canada Limited,95,0.28
+174,Ondansetron,Apotex Inc.,87,0.80
+175,Cyclobenzaprine,"Merck Frosst Canada & Cie, Merck Frosst Canada & Co.",82,23.52
+176,Lisinopril,Apotex Inc.,60,0.13
+177,Atorvastatin,Apotex Inc.,213,0.17
+178,Metoprolol,Apotex Inc.,51,0.06
+179,Meclizine,Pfizer Canada Inc.,198,0.29
+180,Gabapentin,Pharmascience Inc.,214,0.04
+181,Sumatriptan,Pharmascience Inc.,164,8.99
+182,Amlodipine,Teva Canada Limited,47,0.13
+183,Salbutamol,Apotex Inc.,33,0.13
+184,Amoxicillin,Teva Canada Limited,32,0.07
+185,Tobramycin,Novartis Pharma Canada Inc.,116,2.75
+186,Nutritional Product,Nestle Health Science,241,13.22
+187,Zolmitriptan,Teva Canada Limited,113,6.86
+188,Folic Acid,A A Pharma Inc.,179,0.04
+189,Hydroxyurea,Mylan Pharmaceuticals ULC,92,1.02
+190,Evolocumab,Amgen Canada Inc.,231,291.67
+191,Brinzolamide,Novartis Pharma Canada Inc.,36,3.56
+192,Leflunomide,Accel Pharma Inc.,211,2.00
+193,Nitroglycerin,Juno Pharmaceuticals Corp.,142,8.42
+194,Phenobarbital,"Pendopharm, Division of Pharmascience Inc.",162,0.15
+195,Pancrelipase Equivalent To Lipase & Amylase & Protease,Nestle Enterprises S.A.,56,0.41
+196,Testosterone Undecanoate,Pharmascience Inc.,121,0.47
+197,Atovaquone & Proguanil Hcl,Teva Canada Limited,45,4.13
+198,Glyburide,Apotex Inc.,166,0.03
+199,Amoxicillin & Clavulanic Acid,Jamp Pharma Corporation,100,0.10
+200,Rizatriptan,Jamp Pharma Corporation,237,11.12
+201,Ethinyl Estradiol & Norethindrone Acetate,Warner Chilcott Canada Co.,185,16.99
+202,Glucose Oxi-Reductase,Roche Diabetes Care GmbH,183,0.75
+203,Terconazole,Taro Pharmaceuticals Inc.,245,0.64
+204,Tofacitinib Citrate,Taro Pharmaceuticals Inc.,117,27.25
+205,Tolterodine L-Tartrate,Teva Canada Limited,172,0.98
+206,Bilastine,Auro Pharma Inc.,74,1.12
+207,Leuprolide Acetate,Verity Pharmaceuticals Inc.,205,304.00
+208,Clobazam,Teva Canada Limited,42,0.22
+209,Selegiline Hcl,A A Pharma Inc.,36,1.71
+210,Norethindrone,Mylan Pharmaceuticals ULC,194,10.99
+211,Ketoconazole,Taro Pharmaceuticals Inc.,83,0.40
+212,Fluvastatin Sodium,Novartis Pharma Canada Inc.,222,1.62
+213,Pimozide,A A Pharma Inc.,99,0.23
+214,Eplerenone,Mint Pharmaceuticals Inc.,45,1.37
+215,Tramadol Hcl,Taro Pharmaceuticals Inc.,243,0.79
+216,Riluzole,Apotex Inc.,84,7.36
+217,Glatiramer Acetate,Pharmascience Inc.,246,35.84
+218,Benztropine Mesylate,"Pendopharm, Division of Pharmascience Inc.",50,0.06
+219,Sotalol Hcl,Ratiopharm Inc.,122,0.16
+220,Irbesartan,Teva Canada Limited,96,0.23
+221,Lisdexamfetamine Dimesylate,Taro Pharmaceuticals Inc.,141,1.14
+222,Dipyridamole,Apotex Inc.,187,0.26
+223,Docusate Sodium (Dioctyl Sodium Sulfosuccinate),Taro Pharmaceuticals Inc.,238,0.03
+224,Raloxifene Hcl,Apotex Inc.,118,0.51
+225,Ketorolac Tromethamine,Apotex Inc.,120,0.60
+226,Ferrous Sulfate,Generic,150,0.15

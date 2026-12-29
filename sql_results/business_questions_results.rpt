@@ -1,0 +1,668 @@
+﻿Q1. How does demand vary by department and month?
+
+Q1a. Visits and share by department
+
+DepartmentName                                                                                       CompletedVisits SharePct
+---------------------------------------------------------------------------------------------------- --------------- ---------------------------------------
+Emergency                                                                                            4878            27.1
+Internal Medicine                                                                                    2813            15.6
+Laboratory                                                                                           2480            13.8
+Radiology                                                                                            2097            11.6
+Cardiology                                                                                           1730            9.6
+Orthopedics                                                                                          1520            8.4
+Critical Care                                                                                        1152            6.4
+Neurology                                                                                            1116            6.2
+Pediatrics                                                                                           215             1.2
+
+(9 rows affected)
+
+Q1b. The same visits by month. The last row is the total for all departments.
+
+DepartmentName                                                                                       Jan         Feb         Mar         Apr         May         Jun         Jul         Aug         Sep         Oct         Nov         Dec         FullYear
+---------------------------------------------------------------------------------------------------- ----------- ----------- ----------- ----------- ----------- ----------- ----------- ----------- ----------- ----------- ----------- ----------- -----------
+Cardiology                                                                                           176         162         148         135         122         122         122         122         135         148         162         176         1730
+Critical Care                                                                                        117         108         99          90          81          81          81          81          90          99          108         117         1152
+Emergency                                                                                            488         450         413         375         338         338         375         375         375         413         450         488         4878
+Internal Medicine                                                                                    270         248         225         225         202         202         225         225         225         248         248         270         2813
+Laboratory                                                                                           220         220         200         200         200         200         200         200         200         200         220         220         2480
+Neurology                                                                                            99          99          90          90          90          90          90          90          90          90          99          99          1116
+Orthopedics                                                                                          150         138         115         104         115         127         138         138         115         115         127         138         1520
+Pediatrics                                                                                           98          91          26          0           0           0           0           0           0           0           0           0           215
+Radiology                                                                                            198         182         165         165         165         165         165         165         165         182         182         198         2097
+All departments                                                                                      1816        1698        1481        1384        1313        1325        1396        1396        1395        1495        1596        1706        18001
+
+(10 rows affected)
+
+Q2. Who is busiest for the hours they work?
+
+Q2a. By department
+
+DepartmentName                                                                                       Doctors     Visits      WeeklyHours                             VisitsPerHour
+---------------------------------------------------------------------------------------------------- ----------- ----------- --------------------------------------- ---------------------------------------
+Radiology                                                                                            2           2097        72.0                                    0.56
+Laboratory                                                                                           2           2480        96.0                                    0.50
+Emergency                                                                                            7           4878        371.8                                   0.25
+Cardiology                                                                                           3           1730        143.9                                   0.23
+Orthopedics                                                                                          3           1520        131.9                                   0.22
+Internal Medicine                                                                                    7           2813        347.8                                   0.16
+Neurology                                                                                            3           1116        155.9                                   0.14
+Critical Care                                                                                        5           1152        239.8                                   0.09
+Pediatrics                                                                                           3           215         144.0                                   0.03
+
+(9 rows affected)
+
+Q2b. By doctor
+
+DepartmentName                                                                                       DoctorID    DoctorName                                                                                            Visits      WeeklyHours                             VisitsPerHour
+---------------------------------------------------------------------------------------------------- ----------- ----------------------------------------------------------------------------------------------------- ----------- --------------------------------------- ---------------------------------------
+Cardiology                                                                                           100         Lisa Smith                                                                                            681         48.0                                    0.27
+Cardiology                                                                                           98          Debra Gardner                                                                                         526         36.0                                    0.28
+Cardiology                                                                                           99          Jeffrey Lawrence                                                                                      523         60.0                                    0.17
+Critical Care                                                                                        123         Megan Parsons                                                                                         274         48.0                                    0.11
+Critical Care                                                                                        121         Veronica Bowman                                                                                       238         48.0                                    0.10
+Critical Care                                                                                        122         Angela Cohen                                                                                          217         48.0                                    0.09
+Critical Care                                                                                        125         Leslie Adams                                                                                          216         48.0                                    0.09
+Critical Care                                                                                        124         Jeremy Johnson                                                                                        207         48.0                                    0.08
+Emergency                                                                                            93          Jill Rhodes                                                                                           722         60.0                                    0.23
+Emergency                                                                                            97          Anthony Gonzalez                                                                                      717         48.0                                    0.29
+Emergency                                                                                            92          Joshua Walker                                                                                         716         48.0                                    0.29
+Emergency                                                                                            91          Danielle Johnson                                                                                      693         48.0                                    0.28
+Emergency                                                                                            96          Jeffery Wagner                                                                                        683         60.0                                    0.22
+Emergency                                                                                            94          Patricia Miller                                                                                       679         48.0                                    0.27
+Emergency                                                                                            95          Robert Johnson                                                                                        668         60.0                                    0.21
+Internal Medicine                                                                                    119         George Daniel                                                                                         437         48.0                                    0.17
+Internal Medicine                                                                                    118         Deborah Lynch                                                                                         419         48.0                                    0.17
+Internal Medicine                                                                                    116         Mitchell Clark                                                                                        409         60.0                                    0.13
+Internal Medicine                                                                                    117         Joseph Zuniga                                                                                         397         36.0                                    0.21
+Internal Medicine                                                                                    114         Craig Ramirez                                                                                         388         36.0                                    0.21
+Internal Medicine                                                                                    115         Cynthia Diaz                                                                                          384         60.0                                    0.12
+Internal Medicine                                                                                    120         Frank Gray                                                                                            379         59.9                                    0.12
+Laboratory                                                                                           112         Jeremy Roberts                                                                                        1247        48.0                                    0.50
+Laboratory                                                                                           113         Christopher Hall                                                                                      1233        48.0                                    0.49
+Neurology                                                                                            101         Linda Wolfe                                                                                           379         48.0                                    0.15
+Neurology                                                                                            103         Susan Rogers                                                                                          375         60.0                                    0.12
+Neurology                                                                                            102         Matthew Moore                                                                                         362         48.0                                    0.14
+Orthopedics                                                                                          105         Melanie Munoz                                                                                         523         36.0                                    0.28
+Orthopedics                                                                                          106         Lindsay Blair                                                                                         499         48.0                                    0.20
+Orthopedics                                                                                          104         Christopher Davis                                                                                     498         48.0                                    0.20
+Pediatrics                                                                                           107         Amanda Dudley                                                                                         78          48.0                                    0.03
+Pediatrics                                                                                           108         Nicholas Arnold                                                                                       76          36.0                                    0.04
+Pediatrics                                                                                           109         Maria Montgomery                                                                                      61          60.0                                    0.02
+Radiology                                                                                            111         Janet Williams                                                                                        1057        36.0                                    0.56
+Radiology                                                                                            110         Michelle Ray                                                                                          1040        36.0                                    0.55
+
+(35 rows affected)
+
+Q3. How much of what is billed has been collected?
+
+DepartmentName                                                                                       Billed                                  Collected                               OpenPct
+---------------------------------------------------------------------------------------------------- --------------------------------------- --------------------------------------- ---------------------------------------
+Emergency                                                                                            12735803.89                             10002720.40                             21.5
+Critical Care                                                                                        5069543.15                              3888266.03                              23.3
+Orthopedics                                                                                          4195640.05                              3283518.30                              21.7
+Cardiology                                                                                           3118641.87                              2354363.59                              24.5
+Internal Medicine                                                                                    2759266.28                              2120988.08                              23.1
+Radiology                                                                                            2273080.92                              1783772.55                              21.5
+Neurology                                                                                            1645596.52                              713541.01                               56.6
+Laboratory                                                                                           1583112.10                              1237436.50                              21.8
+Pediatrics                                                                                           155829.26                               123396.72                               20.8
+All departments                                                                                      33536514.04                             25508003.18                             23.9
+
+(10 rows affected)
+
+Q4. Which department has a collections problem?
+
+Q4a. By department
+
+DepartmentName                                                                                       Bills       UnpaidBills UnpaidPct                               OpenDollarsPct
+---------------------------------------------------------------------------------------------------- ----------- ----------- --------------------------------------- ---------------------------------------
+Neurology                                                                                            1116        402         36.0                                    56.6
+Internal Medicine                                                                                    2813        412         14.6                                    23.1
+Critical Care                                                                                        1152        167         14.5                                    23.3
+Orthopedics                                                                                          1520        211         13.9                                    21.7
+Cardiology                                                                                           1730        236         13.6                                    24.5
+Laboratory                                                                                           2480        325         13.1                                    21.8
+Pediatrics                                                                                           215         28          13.0                                    20.8
+Emergency                                                                                            4878        627         12.9                                    21.5
+Radiology                                                                                            2097        266         12.7                                    21.5
+
+(9 rows affected)
+
+Q4b. Neurology against all other departments together
+
+DepartmentGroup       Bills       UnpaidBills UnpaidPct
+--------------------- ----------- ----------- ---------------------------------------
+Neurology             1116        402         36.0
+All other departments 16885       2272        13.5
+
+(2 rows affected)
+
+Q5. How old are the outstanding balances?
+
+AgeInDays Bills       OpenAmount                              SharePct
+--------- ----------- --------------------------------------- ---------------------------------------
+0-30      408         742463.89                               9.2
+31-90     749         1293086.61                              16.1
+Over 90   3181        5992960.36                              74.6
+
+(3 rows affected)
+
+Q6. Where do cancellations spike?
+
+Q6a. The 10 highest department-months
+
+DepartmentName                                                                                       VisitMonth  Cancelled   CompletedPlusCancelled CancelledPct
+---------------------------------------------------------------------------------------------------- ----------- ----------- ---------------------- ---------------------------------------
+Orthopedics                                                                                          1           38          188                    20.2
+Orthopedics                                                                                          2           21          159                    13.2
+Critical Care                                                                                        2           9           117                    7.7
+Critical Care                                                                                        11          9           117                    7.7
+Cardiology                                                                                           5           10          132                    7.6
+Cardiology                                                                                           6           10          132                    7.6
+Cardiology                                                                                           7           10          132                    7.6
+Cardiology                                                                                           8           10          132                    7.6
+Laboratory                                                                                           1           18          238                    7.6
+Laboratory                                                                                           2           18          238                    7.6
+
+(10 rows affected)
+
+Q6b. Orthopedics month by month
+
+VisitMonth  Cancelled   CompletedPlusCancelled CancelledPct
+----------- ----------- ---------------------- ---------------------------------------
+1           38          188                    20.2
+2           21          159                    13.2
+3           9           124                    7.3
+4           8           112                    7.1
+5           9           124                    7.3
+6           10          137                    7.3
+7           11          149                    7.4
+8           11          149                    7.4
+9           9           124                    7.3
+10          9           124                    7.3
+11          10          137                    7.3
+12          11          149                    7.4
+
+(12 rows affected)
+
+Q7. Do Critical Care procedure charges rise in winter?
+
+Q7a. Winter against the rest of the year
+
+Season           ProcedureCharges AvgCharge
+---------------- ---------------- ---------------------------------------
+Winter (Dec-Feb) 200              3419.51
+Rest of year     480              2880.12
+
+(2 rows affected)
+
+Q7b. Month by month
+
+VisitMonth  ProcedureCharges AvgCharge
+----------- ---------------- ---------------------------------------
+1           64               3470.83
+2           70               3238.01
+3           54               3154.09
+4           57               2507.94
+5           50               2696.75
+6           47               3416.38
+7           47               2421.29
+8           49               2610.35
+9           55               2861.34
+10          67               2826.84
+11          54               3431.40
+12          66               3562.24
+
+(12 rows affected)
+
+Q8. How full are the ICU rooms over time?
+
+MonthName                      AvailableRoomDays OpenStaysCountedPct                     OpenStaysLeftOutPct
+------------------------------ ----------------- --------------------------------------- ---------------------------------------
+January                        248               58.7                                    58.7
+February                       224               69.2                                    69.2
+March                          248               64.9                                    64.9
+April                          240               68.4                                    68.4
+May                            248               70.4                                    58.9
+June                           240               66.2                                    53.7
+July                           248               66.0                                    53.5
+August                         248               66.9                                    54.4
+September                      240               75.0                                    50.2
+October                        248               82.9                                    45.4
+November                       240               81.7                                    28.7
+December                       248               88.2                                    20.8
+
+(12 rows affected)
+
+Q9. What is the average number of appointments per patient in the last 6 months?
+
+AvgAppointmentsPerPatient
+---------------------------------------
+18.47
+
+(1 row affected)
+
+Q10. Which patients had the highest number of appointments?
+
+PatientID   FirstName                                          LastName                                           TotalAppointments
+----------- -------------------------------------------------- -------------------------------------------------- -----------------
+953         Jessica                                            Herrera                                            40
+956         Courtney                                           Conner                                             40
+963         Richard                                            David                                              40
+964         Shari                                              Smith                                              40
+965         Kevin                                              Riggs                                              40
+966         Rebekah                                            Williams                                           40
+960         Barbara                                            Sanchez                                            40
+961         Robert                                             Ramirez                                            40
+979         Stacie                                             Marshall                                           40
+983         Richard                                            Sanchez                                            40
+984         Justin                                             Garcia                                             40
+985         Tim                                                Short                                              40
+988         Brian                                              Sparks                                             40
+989         Marcus                                             Wright                                             40
+990         Michael                                            Cook                                               40
+993         Yolanda                                            Burns                                              40
+994         Paul                                               Alvarado                                           40
+995         Raymond                                            Miller                                             40
+998         Melissa                                            Rodriguez                                          40
+1000        Warren                                             Nelson                                             40
+1003        Joel                                               Cox                                                40
+1010        Kimberly                                           Bradley                                            40
+1012        Elizabeth                                          Gomez                                              40
+1013        Hannah                                             Cox                                                40
+1018        Kristina                                           Holland                                            40
+1021        Justin                                             Goodman                                            40
+1023        Christopher                                        Lozano                                             40
+1024        Justin                                             Gallegos                                           40
+1026        Vanessa                                            Spencer                                            40
+1028        Benjamin                                           Lucas                                              40
+1030        Rhonda                                             Mendez                                             40
+1032        Kimberly                                           Padilla                                            40
+1034        Jennifer                                           Mendoza                                            40
+1037        Joseph                                             Clark                                              40
+1040        Megan                                              Chambers                                           40
+1047        Julie                                              Lewis                                              40
+1045        Linda                                              Baker                                              40
+1052        Nathaniel                                          Miles                                              40
+1060        Amanda                                             Howard                                             40
+1061        Diamond                                            Cohen                                              40
+1063        Heidi                                              Jordan                                             40
+1064        Richard                                            Cunningham                                         40
+1066        Ashley                                             Atkinson                                           40
+1068        Ryan                                               Hawkins                                            40
+1072        Emily                                              Taylor                                             40
+1073        Amanda                                             Little                                             40
+1077        Danny                                              Bell                                               40
+1079        Anthony                                            Juarez                                             40
+1081        Christina                                          Glover                                             40
+1083        Jessica                                            Ellis                                              40
+1084        Kathryn                                            Williams                                           40
+1086        Robert                                             Anderson                                           40
+1092        Shawn                                              Lynch                                              40
+1095        Casey                                              Marshall                                           40
+1096        Edward                                             Randolph                                           40
+1100        Cody                                               Garcia                                             40
+1101        Maria                                              Rivera                                             40
+1104        Jeffery                                            Huang                                              40
+1108        Antonio                                            Guzman                                             40
+1110        Kristina                                           Lane                                               40
+1113        Tracy                                              Guerrero                                           40
+1114        Brittany                                           Spencer                                            40
+1116        Stephen                                            Marks                                              40
+1117        Christine                                          Becker                                             40
+1119        Anthony                                            Lee                                                40
+1120        Susan                                              Wells                                              40
+1122        Kevin                                              Meyer                                              40
+1123        Patricia                                           Evans                                              40
+1125        Rita                                               Arroyo                                             40
+1127        Kathy                                              Burns                                              40
+1129        Lisa                                               Smith                                              40
+1131        Kristen                                            Jimenez                                            40
+1133        Darrell                                            York                                               40
+1137        Travis                                             Allen                                              40
+1138        Curtis                                             Gutierrez                                          40
+1141        Alyssa                                             Williams                                           40
+1143        Emily                                              English                                            40
+1148        Rhonda                                             Short                                              40
+1154        Debbie                                             Miller                                             40
+1155        Patricia                                           Fernandez                                          40
+1157        Tanya                                              Schultz                                            40
+1159        Evan                                               Soto                                               40
+1162        Mary                                               Johnston                                           40
+1163        Jose                                               Herrera                                            40
+1164        Sean                                               Lyons                                              40
+1165        Tracey                                             Mendez                                             40
+1166        Wendy                                              Chan                                               40
+1169        Patricia                                           Adams                                              40
+1170        Kathryn                                            Weaver                                             40
+1173        Thomas                                             Smith                                              40
+1175        Danielle                                           Mcfarland                                          40
+1176        Melissa                                            Martinez                                           40
+1178        Cynthia                                            Elliott                                            40
+1187        Dominique                                          Ryan                                               40
+1190        Garrett                                            White                                              40
+1191        Nicholas                                           Pierce                                             40
+1198        Christine                                          Brown                                              40
+1199        Andrew                                             Dillon                                             40
+1202        Carlos                                             Patel                                              40
+1203        Joseph                                             Bradley                                            40
+1204        Kathy                                              Smith                                              40
+1205        Scott                                              Williamson                                         40
+1196        Kevin                                              Huerta                                             40
+1207        Kimberly                                           Pace                                               40
+1211        Cheryl                                             Holt                                               40
+1212        Mark                                               Gutierrez                                          40
+1209        Susan                                              Roberts                                            40
+1217        Joseph                                             Miller                                             40
+1222        Jeffrey                                            Callahan                                           40
+1223        Laura                                              Nguyen                                             40
+1225        Mark                                               Newman                                             40
+1229        Cindy                                              Gibson                                             40
+1234        Jason                                              Navarro                                            40
+1241        Wendy                                              Holland                                            40
+1242        Brittany                                           Burns                                              40
+1239        Andrew                                             Jimenez                                            40
+1245        David                                              Thomas                                             40
+1247        Christine                                          Huffman                                            40
+1251        Robert                                             Boyd                                               40
+1254        Kristy                                             Wood                                               40
+1255        Jill                                               Brown                                              40
+1264        Sherry                                             Kerr                                               40
+1273        Jacob                                              Nunez                                              40
+1278        Russell                                            Melendez                                           40
+1285        Todd                                               Esparza                                            40
+1286        Stephanie                                          Mosley                                             40
+1287        Breanna                                            Price                                              40
+1292        Timothy                                            Moss                                               40
+1296        Jill                                               Scott                                              40
+1301        Erin                                               Becker                                             40
+1305        David                                              Leach                                              40
+1307        Diana                                              Stevens                                            40
+1308        Michele                                            Ryan                                               40
+1310        Shane                                              Graham                                             40
+1317        Jamie                                              Stephens                                           40
+1319        Patricia                                           Burton                                             40
+1321        Allison                                            Benson                                             40
+1322        Anthony                                            Thomas                                             40
+1331        Glenn                                              Peters                                             40
+1334        Sheila                                             Reynolds                                           40
+1336        Carol                                              Gonzales                                           40
+1351        Mark                                               Hayden                                             40
+1354        Keith                                              Ibarra                                             40
+1355        Sabrina                                            Wolfe                                              40
+1363        Vanessa                                            Wallace                                            40
+1364        Calvin                                             Vasquez                                            40
+1365        Kevin                                              Ray                                                40
+1369        Dominique                                          Reyes                                              40
+1370        Keith                                              Jordan                                             40
+1374        Dominique                                          Lyons                                              40
+1377        Omar                                               Mclaughlin                                         40
+1379        Sandra                                             Parsons                                            40
+1384        Amanda                                             Burnett                                            40
+1386        Bradley                                            Johnson                                            40
+1389        Lori                                               Burns                                              40
+1391        Lawrence                                           Davis                                              40
+1392        Heidi                                              Sullivan                                           40
+1394        Christine                                          Freeman                                            40
+1396        Mark                                               Johnson                                            40
+1397        Gabrielle                                          Williams                                           40
+1401        Allison                                            Watson                                             40
+1399        Andres                                             Gonzalez                                           40
+1411        Carol                                              Shelton                                            40
+1412        Tiffany                                            Strickland                                         40
+1416        Theodore                                           Sharp                                              40
+1417        Jenna                                              Henderson                                          40
+1421        Lindsey                                            Pena                                               40
+1426        Andrew                                             Blake                                              40
+1428        Ashley                                             Morrow                                             40
+1431        Haley                                              Kim                                                40
+1433        Mary                                               Stone                                              40
+1435        Kayla                                              Hernandez                                          40
+1443        Justin                                             Schneider                                          40
+1444        Angela                                             Edwards                                            40
+1449        Barbara                                            Garcia                                             40
+1455        Heather                                            Jordan                                             40
+1458        Sarah                                              Wright                                             40
+1460        Christine                                          Yoder                                              40
+1461        Jennifer                                           Miles                                              40
+1468        Holly                                              Gray                                               40
+1470        Morgan                                             Carroll                                            40
+1471        Vincent                                            Ross                                               40
+1474        Devin                                              Kim                                                40
+
+(183 rows affected)
+
+Q11. How have appointment volumes changed over time by month?
+
+AppointmentYear AppointmentMonth TotalAppointments
+--------------- ---------------- -----------------
+2025            1                1988
+2025            2                1840
+2025            3                1597
+2025            4                1494
+2025            5                1417
+2025            6                1430
+2025            7                1507
+2025            8                1507
+2025            9                1506
+2025            10               1615
+2025            11               1720
+2025            12               1843
+2026            1                133
+2026            2                118
+2026            3                118
+2026            4                112
+2026            5                121
+2026            6                98
+
+(18 rows affected)
+
+Q12. Which doctors have the highest patient load? How does each doctor's appointment load compare with their availability?
+
+DoctorID    FirstName                                          LastName                                           Specialization                                                                                       WeeklyScheduledHours                    TotalAppointments
+----------- -------------------------------------------------- -------------------------------------------------- ---------------------------------------------------------------------------------------------------- --------------------------------------- -----------------
+113         Christopher                                        Hall                                               Pathologist                                                                                          48.0                                    1364
+112         Jeremy                                             Roberts                                            Pathologist                                                                                          48.0                                    1364
+110         Michelle                                           Ray                                                Radiologist                                                                                          36.0                                    1154
+111         Janet                                              Williams                                           Radiologist                                                                                          36.0                                    1145
+93          Jill                                               Rhodes                                             Emergency Physician                                                                                  60.0                                    796
+97          Anthony                                            Gonzalez                                           Emergency Physician                                                                                  48.0                                    795
+92          Joshua                                             Walker                                             Emergency Physician                                                                                  48.0                                    792
+91          Danielle                                           Johnson                                            Emergency Physician                                                                                  48.0                                    769
+100         Lisa                                               Smith                                              Cardiologist                                                                                         48.0                                    764
+94          Patricia                                           Miller                                             Emergency Physician                                                                                  48.0                                    763
+
+(10 rows affected)
+
+Q13. Which departments have the highest number of completed appointments and the greatest overall patient demand?
+
+DepartmentName                                                                                       CompletedAppointments
+---------------------------------------------------------------------------------------------------- ---------------------
+Emergency                                                                                            4878
+Internal Medicine                                                                                    2813
+Laboratory                                                                                           2480
+Radiology                                                                                            2097
+Cardiology                                                                                           1730
+Orthopedics                                                                                          1520
+Critical Care                                                                                        1152
+Neurology                                                                                            1116
+Pediatrics                                                                                           215
+
+(9 rows affected)
+
+Q14. Which departments have the most completed appointments handled by doctors?
+
+DepartmentName                                                                                       CompletedAppointments
+---------------------------------------------------------------------------------------------------- ---------------------
+Emergency                                                                                            4878
+Internal Medicine                                                                                    2813
+Laboratory                                                                                           2480
+Radiology                                                                                            2097
+Cardiology                                                                                           1730
+Orthopedics                                                                                          1520
+Critical Care                                                                                        1152
+Neurology                                                                                            1116
+Pediatrics                                                                                           215
+
+(9 rows affected)
+
+Q15. What is the total revenue generated by each department?
+
+DepartmentName                                                                                       TotalRevenue
+---------------------------------------------------------------------------------------------------- ---------------------------------------
+Emergency                                                                                            12735803.89
+Critical Care                                                                                        5069543.15
+Orthopedics                                                                                          4195640.05
+Cardiology                                                                                           3118641.87
+Internal Medicine                                                                                    2759266.28
+Radiology                                                                                            2273080.92
+Neurology                                                                                            1645596.52
+Laboratory                                                                                           1583112.10
+Pediatrics                                                                                           155829.26
+
+(9 rows affected)
+
+Q16. What is the revenue distribution by department and payment status?
+
+DepartmentName                                                                                       PaymentStatus        RevenueAmount
+---------------------------------------------------------------------------------------------------- -------------------- ---------------------------------------
+Cardiology                                                                                           Paid                 2354363.59
+Cardiology                                                                                           Pending              300302.66
+Cardiology                                                                                           Unpaid               463975.62
+Critical Care                                                                                        Paid                 3888266.03
+Critical Care                                                                                        Pending              435184.14
+Critical Care                                                                                        Unpaid               746092.98
+Emergency                                                                                            Paid                 10002720.40
+Emergency                                                                                            Pending              1079396.54
+Emergency                                                                                            Unpaid               1653686.95
+Internal Medicine                                                                                    Paid                 2120988.08
+Internal Medicine                                                                                    Pending              218336.54
+Internal Medicine                                                                                    Unpaid               419941.66
+Laboratory                                                                                           Paid                 1237436.50
+Laboratory                                                                                           Pending              137337.39
+Laboratory                                                                                           Unpaid               208338.21
+Neurology                                                                                            Paid                 713541.01
+Neurology                                                                                            Pending              320567.40
+Neurology                                                                                            Unpaid               611488.11
+Orthopedics                                                                                          Paid                 3283518.30
+Orthopedics                                                                                          Pending              336535.20
+Orthopedics                                                                                          Unpaid               575586.55
+Pediatrics                                                                                           Paid                 123396.72
+Pediatrics                                                                                           Pending              7755.23
+Pediatrics                                                                                           Unpaid               24677.31
+Radiology                                                                                            Paid                 1783772.55
+Radiology                                                                                            Pending              200227.46
+Radiology                                                                                            Unpaid               289080.91
+
+(27 rows affected)
+
+Q17. Which patients have the highest outstanding unpaid balances?
+
+PatientID   FirstName                                          LastName                                           OutstandingAmount
+----------- -------------------------------------------------- -------------------------------------------------- ---------------------------------------
+1425        James                                              Murphy                                             42888.95
+1468        Holly                                              Gray                                               32869.99
+1254        Kristy                                             Wood                                               32527.02
+1187        Dominique                                          Ryan                                               31126.46
+1193        Kevin                                              Cross                                              29741.32
+1068        Ryan                                               Hawkins                                            29021.55
+1128        David                                              Reyes                                              28963.89
+1378        Laurie                                             Warner                                             27472.78
+1124        Gina                                               Little                                             26676.02
+1409        Martin                                             Moore                                              25734.67
+
+(10 rows affected)
+
+Q18. What are the top diagnoses recorded in completed visits?
+
+Diagnosis                                                                                                                                                                                                                                                       DiagnosisCount
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- --------------
+Migraine                                                                                                                                                                                                                                                        1030
+Minor laceration                                                                                                                                                                                                                                                859
+Sprained ankle                                                                                                                                                                                                                                                  827
+Chest pain — cardiac rule-out                                                                                                                                                                                                                                   825
+Acute dehydration                                                                                                                                                                                                                                               771
+Minor head injury                                                                                                                                                                                                                                               758
+Dyslipidaemia                                                                                                                                                                                                                                                   662
+Dyslipidaemia — elevated LDL                                                                                                                                                                                                                                    558
+Abnormal CBC — anaemia suspected                                                                                                                                                                                                                                497
+Elevated liver enzymes — further workup required                                                                                                                                                                                                                479
+
+(10 rows affected)
+
+Q19. Which are the top 5 most prescribed medicines?
+
+MedicineName                                                                                         TimesPrescribed
+---------------------------------------------------------------------------------------------------- ---------------
+Acetaminophen                                                                                        4690
+Ibuprofen                                                                                            3279
+Ondansetron                                                                                          3019
+Omeprazole                                                                                           2679
+Naproxen                                                                                             2579
+
+(5 rows affected)
+
+Q20. Which diagnoses are most frequently associated with specific medicines?
+
+Diagnosis                                                                                                                                                                                                                                                       MedicineName                                                                                         PrescriptionCount
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------- -----------------
+Gastritis                                                                                                                                                                                                                                                       Omeprazole                                                                                           630
+Migraine                                                                                                                                                                                                                                                        Acetaminophen                                                                                        366
+Sprained ankle                                                                                                                                                                                                                                                  Ketorolac Tromethamine                                                                               330
+Dyslipidaemia                                                                                                                                                                                                                                                   Atorvastatin                                                                                         318
+Minor laceration                                                                                                                                                                                                                                                Acetaminophen                                                                                        315
+Sprained ankle                                                                                                                                                                                                                                                  Ibuprofen                                                                                            314
+Chest pain — cardiac rule-out                                                                                                                                                                                                                                   Ketorolac Tromethamine                                                                               313
+Minor laceration                                                                                                                                                                                                                                                Ondansetron                                                                                          312
+Dyslipidaemia                                                                                                                                                                                                                                                   Fluvastatin Sodium                                                                                   308
+Chest pain — cardiac rule-out                                                                                                                                                                                                                                   Ondansetron                                                                                          306
+Migraine                                                                                                                                                                                                                                                        Ibuprofen                                                                                            299
+Minor laceration                                                                                                                                                                                                                                                Ketorolac Tromethamine                                                                               297
+Migraine                                                                                                                                                                                                                                                        Ketorolac Tromethamine                                                                               296
+Acute dehydration                                                                                                                                                                                                                                               Ondansetron                                                                                          296
+Migraine                                                                                                                                                                                                                                                        Ondansetron                                                                                          295
+
+(15 rows affected)
+
+Q21. What is the room utilization count by room type?
+
+RoomType                                           UsageCount
+-------------------------------------------------- -----------
+Exam                                               4512
+Treatment                                          1550
+General                                            1080
+Private                                            660
+ICU                                                428
+
+(5 rows affected)
+
+Q22. What percentage of rooms were occupied by room type?
+
+RoomType                                           OccupancyPercentage
+-------------------------------------------------- ---------------------------------------
+Exam                                               30.434782608695
+General                                            84.615384615384
+ICU                                                100.000000000000
+Private                                            45.454545454545
+Treatment                                          50.000000000000
+
+(5 rows affected)
+
+Q23. Which departments use rooms most frequently?
+
+DepartmentName                                                                                       RoomAssignments
+---------------------------------------------------------------------------------------------------- ---------------
+Laboratory                                                                                           2423
+Radiology                                                                                            2096
+Emergency                                                                                            1543
+Internal Medicine                                                                                    692
+Critical Care                                                                                        428
+Cardiology                                                                                           380
+Orthopedics                                                                                          342
+Neurology                                                                                            280
+Pediatrics                                                                                           46
+
+(9 rows affected)
+
+
+
